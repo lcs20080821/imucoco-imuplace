@@ -1,0 +1,28 @@
+# Python / environments
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+env/
+
+# Node / Vite frontend build artifacts
+imuplace/web/node_modules/
+imuplace/web/dist/
+
+# Downloaded weights, datasets, and upstream vendor clone
+imuplace/artifacts/
+imuplace/vendor/
+
+# Restricted SMPL model assets (must be downloaded by each user from smpl.is.tue.mpg.de)
+*.pkl
+smpl/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/
+.idea/
