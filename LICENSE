@@ -1,0 +1,54 @@
+GNU GENERAL PUBLIC LICENSE
+Version 3, 29 June 2007
+
+This project builds upon and includes portions derived from IMUCoCo
+(https://github.com/cmusmashlab/IMUCoCo), which is licensed under the
+GNU General Public License v3.0.
+
+Copyright (C) 2025 Haozhe Zhou, Riku Arakawa, Yuvraj Agarwal, Mayank Goel (upstream IMUCoCo)
+Copyright (C) 2026 imucoco-imuplace contributors
+
+This program is free software: you can redistribute it and/or modify
+it under the terms of the GNU General Public License as published by
+the Free Software Foundation, either version 3 of the License, or
+(at your option) any later version.
+
+This program is distributed in the hope that it will be useful,
+but WITHOUT ANY WARRANTY; without even the implied warranty of
+MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+GNU General Public License for more details.
+
+You should have received a copy of the GNU General Public License
+along with this program.  If not, see <https://www.gnu.org/licenses/>.
+
+Full license text: https://www.gnu.org/licenses/gpl-3.0.txt
+
+---
+
+Third-Party & Asset Notices
+---------------------------
+
+1. IMUCoCo (CMU SMASH Lab)
+   - Source: https://github.com/cmusmashlab/IMUCoCo (pinned commit d7dd17c7)
+   - License: GNU GPL v3.0
+   - Files adapted/copied from upstream:
+     * imuplace/imuplace/vids.py (SMPL vertex ID tables copied from utils/imu_config.py)
+     * imuplace/vendor_patch/path_config.py (configuration template from path_config.py)
+   - Pretrained weights and datasets (imucoco_best.pth, poser_dtp_best.pth,
+     all_error_loss_map.pth, imucoco_dataset_12.zip) are NOT redistributed in
+     this repository; users download them from the upstream release source.
+
+2. SMPL Body Model (Max Planck Institute for Intelligent Systems)
+   - Source: https://smpl.is.tue.mpg.de/
+   - License: MPI SMPL License (non-commercial research use; separate registration required)
+   - Raw model files (*.pkl, smpl/) are excluded from this repository via .gitignore.
+   - Note: imuplace/out/imuplace_advisor.html embeds a static rest-pose mesh
+     (v_template vertices and triangle face indices) solely for offline course
+     demonstration. Before publishing this repository publicly, review MPI SMPL
+     licensing requirements or remove imuplace/out/imuplace_advisor.html.
+     The frontend dev fixture (imuplace/web/src/data/dev-payload.json) does NOT
+     contain SMPL mesh geometry.
+
+3. Visual Design Reference
+   - imuplace/web/DESIGN.md draws aesthetic inspiration from the Oura design
+     token reference in VoltAgent/awesome-design-md.

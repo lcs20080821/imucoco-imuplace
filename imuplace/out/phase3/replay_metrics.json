@@ -163,8 +163,7 @@
         }
       ],
       "artifacts": {
-        "gif": "E:\\learn\\lecture\\pervasive_edge_computing\\topic_04_IMUCoCo_任意位置IMU姿态感知\\imuplace\\out\\phase3\\imucoco_p10_torso_squats_comparison.gif",
-        "mp4": "E:\\learn\\lecture\\pervasive_edge_computing\\topic_04_IMUCoCo_任意位置IMU姿态感知\\imuplace\\out\\phase3\\imucoco_p10_torso_squats_comparison.mp4"
+        "mp4": "imuplace/out/phase3/imucoco_p10_torso_squats_comparison.mp4"
       }
     },
     {
@@ -305,8 +304,7 @@
         }
       ],
       "artifacts": {
-        "gif": "E:\\learn\\lecture\\pervasive_edge_computing\\topic_04_IMUCoCo_任意位置IMU姿态感知\\imuplace\\out\\phase3\\imucoco_p10_upper_golf_swing_comparison.gif",
-        "mp4": "E:\\learn\\lecture\\pervasive_edge_computing\\topic_04_IMUCoCo_任意位置IMU姿态感知\\imuplace\\out\\phase3\\imucoco_p10_upper_golf_swing_comparison.mp4"
+        "mp4": "imuplace/out/phase3/imucoco_p10_upper_golf_swing_comparison.mp4"
       }
     }
   ]

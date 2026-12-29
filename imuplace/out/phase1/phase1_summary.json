@@ -5,7 +5,7 @@
   "gpu": "NVIDIA GeForce RTX 4090",
   "cuda_available": true,
   "ablation": {
-    "csv": "/mnt/data/lics/repos/topic_04_IMUCoCo/imuplace/out/phase1/ablation_real_gae.csv",
+    "csv": "imuplace/out/phase1/ablation_real_gae.csv",
     "files_per_focus": {
       "Upper": 114,
       "Lower": 120,
@@ -408,7 +408,7 @@
     ]
   },
   "benchmark": {
-    "csv": "/mnt/data/lics/repos/topic_04_IMUCoCo/imuplace/out/phase1/edge_benchmark.csv",
+    "csv": "imuplace/out/phase1/edge_benchmark.csv",
     "table": [
       {
         "device": "cpu",
@@ -673,8 +673,8 @@
     ]
   },
   "official_hpe": {
-    "csv": "/mnt/data/lics/repos/topic_04_IMUCoCo/imuplace/out/phase1/hpe_official_results.csv",
-    "source_csv": "/mnt/data/lics/repos/topic_04_IMUCoCo/imuplace/vendor/IMUCoCo/exp_out/hpe/dtp_repro_v1_test_imucoco_results.csv",
+    "csv": "imuplace/out/phase1/hpe_official_results.csv",
+    "source_csv": "vendor/IMUCoCo/exp_out/hpe/dtp_repro_v1_test_imucoco_results.csv",
     "mean_GAE_by_focus": {
       "Lower": 27.4973,
       "Torso": 28.2856,
